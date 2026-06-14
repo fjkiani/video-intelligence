@@ -1,0 +1,22 @@
+# Auth — never commit
+auth.json
+config/.env
+*.env
+
+# Outputs — large, regenerable
+transcripts/
+extractions/
+outputs/
+*.csv
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Playwright
+playwright-report/
+test-results/
